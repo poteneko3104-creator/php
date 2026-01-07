@@ -1,0 +1,48 @@
+.result__content{
+    /*中央に揃える*/
+    margin: 0 auto;
+    /*内枠を確保*/
+    padding: 60px 15px;
+    /*最大幅を指定*/
+    max-width: 1230px;
+}
+.result{
+    /*テクストを真ん中に配置*/
+    text-align: center;
+}
+.result__text--correct{
+    /*文字の色を設定*/
+    color:#ff0000;
+}
+.result__text--incorrect{
+    /*文字の色を設定*/
+    color: #0000ff;
+}
+.answer-table{
+    /*外枠を設定*/
+    border: 1px solid #ddd;
+}
+.answer-table__inner{
+    /*広さを設定*/
+    width: 100%;
+}
+.answer-table__header{
+    /*内枠を確保*/
+    padding:15px;
+    /*幅を指定*/
+    width: 20%;
+    /*下線を指定*/
+    border-bottom: 1px solid #ddd;
+    /*背景色を指定*/
+    background-color: #eee;
+    /*太文字に設定*/
+    font-weight: bold;
+}
+.answer-table__text{
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+.answer-table__row:last-child .answer-table__header,
+.answer-table__row:last-child .answer-table__text{
+    border-bottom-width: 0;
+}
