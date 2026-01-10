@@ -1,0 +1,61 @@
+/**検索タイトル部分**/
+.search-form__content{
+    /**中央に寄せる**/
+    margin: 0 auto;
+    /**内側枠**/
+    padding: 60px 15px;
+    /**最大幅**/
+    max-width: 1230px;
+}
+
+.search-form___content-title{
+    /*文字列を中央に*/
+    text-align: center;
+}
+/**検索枠とボタン**/
+.search-form{
+    /**flexボックス化**/
+    display: flex;
+    /**真ん中に設定する**/
+    justify-content: center;
+}
+/**検索枠外枠**/
+.search-form___item{
+    /**内側枠**/
+    padding: 0 5px;
+    /**幅**/
+    width: 300px;
+}
+/****/
+.search-form__item-select{
+    /**内側幅*/
+    padding: 10px;
+    /**親幅maxに**/
+    width:100%;
+    /**高さ設定*/
+    height: 40px;
+    /**外枠*/
+    border: 1px solid #ddd;
+    /**外枠角丸み*/
+    border-radius: 3px;
+
+    appearance: none;
+}
+/*検索ボタン配置*/
+.search-form__button{
+    /*内側枠*/
+    padding:0 5px;
+    /*幅*/
+    width: 120px;
+}
+/**検索ボタン中身*/
+.search-form__button-submit-btn{
+    padding: 10px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 3px;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}

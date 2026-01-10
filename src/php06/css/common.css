@@ -1,0 +1,20 @@
+.header{
+    /*header部分の背景色を選択*/
+    background: #000;
+}
+.header-inner{
+    /*中央に寄せる*/
+    margin: 0 auto;
+    /*内側枠の幅を設定*/
+    padding:20px 15px;
+    /*最大幅の設定*/
+    max-width:1230px;
+}
+.header-logo{
+    /*文字色白に*/
+    color: white;
+    /*文字装飾無*/
+    text-decoration: none;
+    /*文字サイズ設定*/
+    font-size: 24px;
+}
